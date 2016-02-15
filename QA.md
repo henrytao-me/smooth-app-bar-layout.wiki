@@ -13,3 +13,9 @@ smoothAppBarLayout.setScrollTargetCallback(new ScrollTargetCallback() {
   }
 });
 ```
+
+### Why does scrolling in ViewPager not work after orientation changed? 
+
+Implement ViewPager with FragmentPagerAdapter is kind of tricky in orientation changed. You have to double check if those child fragments are initiated or not. The simplest solution is to use tag. Please refer to my sample code for more details. 
+
+
