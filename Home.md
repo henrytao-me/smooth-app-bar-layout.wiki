@@ -8,7 +8,12 @@ compile "me.henrytao:smooth-app-bar-layout:<latest-version>"
 
 `smooth-app-bar-layout` is deployed to `jCenter`. Make sure you have `jcenter()` in your project gradle. 
 
-## Notes
+## Important Notes
+
+- Remember to set `android:id` for `me.henrytao.smoothappbarlayout.SmoothAppBarLayout` in layout file so that it can call `onSaveInstanceState` and `onRestoreInstanceState` correctly. Otherwise, it won't work correctly with `onOrientationChanged`.
+- Remember to set `android:minHeight` for `me.henrytao.smoothappbarlayout.SmoothAppBarLayout` in layout file if you use `ViewPager`.
+
+## More information
 
 - Check out download badge in [README](https://github.com/henrytao-me/smooth-app-bar-layout) to know latest version. 
 - Check out sidebar for more information about features and APIs.
