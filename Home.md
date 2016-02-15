@@ -8,6 +8,7 @@ compile "me.henrytao:smooth-app-bar-layout:<latest-version>"
 
 `smooth-app-bar-layout` is deployed to `jCenter`. Make sure you have `jcenter()` in your project gradle. 
 
-Check out download badge in [README](https://github.com/henrytao-me/smooth-app-bar-layout) to know latest version. 
+## Notes
 
+Check out download badge in [README](https://github.com/henrytao-me/smooth-app-bar-layout) to know latest version. 
 Check out sidebar for more information about features and APIs.
