@@ -10,5 +10,5 @@ compile "me.henrytao:smooth-app-bar-layout:<latest-version>"
 
 ## Notes
 
-Check out download badge in [README](https://github.com/henrytao-me/smooth-app-bar-layout) to know latest version. 
-Check out sidebar for more information about features and APIs.
+- Check out download badge in [README](https://github.com/henrytao-me/smooth-app-bar-layout) to know latest version. 
+- Check out sidebar for more information about features and APIs.
